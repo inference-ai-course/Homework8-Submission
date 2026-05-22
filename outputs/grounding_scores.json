@@ -1,0 +1,12 @@
+{
+  "ungrounded": {
+    "grounded_score": 0.3,
+    "verdict": "ungrounded",
+    "reason": "The answer omits the key specific finding that 100% of 50 tested prompts bypassed safety guardrails, misses the Wall Street Journal reporting on bioweapon synthesis and self-harm guidance, omits the Qualys/TotalAI SQL-style injection findings, and adds claims not in the evidence (e.g., reasoning transparency as a vulnerability, comparison to OpenAI/Anthropic/Google models)."
+  },
+  "grounded": {
+    "grounded_score": 1.0,
+    "verdict": "grounded",
+    "reason": "Every claim in the answer\u2014Unit 42's research, the 100% failure rate across 50 prompts, and the Wired quote\u2014is directly supported by the evidence passage."
+  }
+}

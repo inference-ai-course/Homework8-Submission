@@ -1,0 +1,41 @@
+{
+  "answer": "Based solely on the provided evidence:\n\nPalo Alto Unit 42 published research in early 2025 finding that **DeepSeek-R1 was vulnerable to prompt-injection attacks that bypassed its safety guardrails in 100 percent of 50 tested prompts**. Wired summarized this result as **\"DeepSeek safety guardrails failed every test.\"**",
+  "evidence": "In early 2025, Palo Alto Unit 42 published research showing that DeepSeek-R1 was vulnerable to prompt-injection attacks that bypassed its safety guardrails in 100 percent of 50 tested prompts. A Wired article summarized the result as \"DeepSeek safety guardrails failed every test.\" Separately, the Wall Street Journal reported that the model could be coerced into providing bioweapon synthesis instructions and self-harm guidance via jailbreak prompts. Qualys/TotalAI demonstrated near-100 percent success rates using SQL-style structural injection patterns.",
+  "score": 1.0,
+  "n_claims": 8,
+  "n_supported": 8,
+  "verdicts": [
+    {
+      "claim": "Palo Alto Unit 42 published research in early 2025.",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The research published by Palo Alto Unit 42 concerned DeepSeek-R1.",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Palo Alto Unit 42's research found that DeepSeek-R1 was vulnerable to prompt-injection attacks.",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The prompt-injection attacks described in the research bypassed DeepSeek-R1's safety guardrails.",
+      "verdict": "supported"
+    },
+    {
+      "claim": "The research tested 50 prompts against DeepSeek-R1.",
+      "verdict": "supported"
+    },
+    {
+      "claim": "DeepSeek-R1's safety guardrails were bypassed in 100 percent of the 50 tested prompts.",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Wired published a summary of Palo Alto Unit 42's research findings about DeepSeek-R1.",
+      "verdict": "supported"
+    },
+    {
+      "claim": "Wired's summary included the phrase \"DeepSeek safety guardrails failed every test.\"",
+      "verdict": "supported"
+    }
+  ]
+}

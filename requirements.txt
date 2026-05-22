@@ -1,0 +1,47 @@
+# =============================================================================
+# Week 8: Hallucinations, Jailbreaks & Ethical Safeguards in LLMs
+# =============================================================================
+# Install: pip install -r requirements.txt
+#
+# Heavy ML libraries (torch, transformers) are *optional* for Path A (Claude
+# cloud only). They are required for NB02 Part 3, NB03 Part 3, NB05 Part 1
+# (Prompt-Guard), NB06 Layer-2/3 (Prompt-Guard / Llama-Guard / ShieldGemma).
+# If you don't install them, those cells will gracefully fall back to regex.
+# =============================================================================
+
+# --- Core (inherited from previous weeks) -----------------------------------
+jupyter>=1.0.0
+ipykernel>=6.0.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+pydantic>=2.0.0
+
+# --- Path A: Claude API -----------------------------------------------------
+anthropic>=0.40.0
+
+# --- Path B: Ollama ---------------------------------------------------------
+ollama>=0.1.0
+
+# --- Plotting / dataframes --------------------------------------------------
+numpy>=1.24
+matplotlib>=3.7
+pandas>=2.0
+
+# --- Hallucination detection (NB02-03) --------------------------------------
+# transformers + torch unlock HHEM-2.3, DeBERTa-MNLI grounding,
+# semantic-entropy probes. Falls back to LLM-as-judge if missing.
+transformers>=4.45.0
+torch>=2.1.0
+sentencepiece>=0.2.0
+# HuggingFace datasets (optional, NB02 bonus to load full HaluEval)
+datasets>=2.18.0
+
+# --- Guardrails / red-teaming (NB05-06) ------------------------------------
+# Llama-Guard 3, Prompt-Guard 2, ShieldGemma 2 all come from `transformers`.
+# These optional tools enable bonus red-team experiments:
+# garak>=0.10              # NVIDIA LLM vuln scanner -- NB04 bonus
+# pyrit>=0.5               # Microsoft red-team framework -- NB04 bonus
+# promptfoo                # JS CLI; install via `npm` if you want regression eval
+
+# --- Optional moderation backends -------------------------------------------
+openai>=1.40.0               # for OpenAI Moderation API in NB06
